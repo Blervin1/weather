@@ -1,75 +1,59 @@
-# React + TypeScript + Vite
+# Weather Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## English
 
-Currently, two official plugins are available:
+Weather is a React + TypeScript + Vite application for displaying the current weather and forecast information for a chosen location.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Features:
+- Search weather by city name
+- Display current temperature, humidity, wind speed, and weather conditions
+- Show weather forecast for the next few days
+- Responsive UI for desktop and mobile
 
-## React Compiler
+Getting started:
+1. Install dependencies:
+   npm install
+2. Start the development server:
+   npm run dev
+3. Open the app in your browser
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Build for production:
+   npm run build
 
-Note: This will impact Vite dev & build performances.
+Run production preview:
+   npm run preview
 
-## Expanding the ESLint configuration
+Project structure:
+- src/ - application source code
+- public/ - static assets
+- vite.config.ts - Vite configuration
+- tsconfig.json - TypeScript configuration
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Русский
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Weather — это приложение на React + TypeScript + Vite для отображения текущей погоды и прогноза по выбранному городу.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Возможности:
+- Поиск погоды по названию города
+- Отображение текущей температуры, влажности, скорости ветра и погодных условий
+- Прогноз на несколько дней вперед
+- Адаптивный интерфейс для десктопа и мобильных устройств
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Запуск проекта:
+1. Установите зависимости:
+   npm install
+2. Запустите дев-сервер:
+   npm run dev
+3. Откройте приложение в браузере
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Сборка для продакшена:
+   npm run build
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Предпросмотр сборки:
+   npm run preview
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Структура проекта:
+- src/ - исходный код приложения
+- public/ - статические файлы
+- vite.config.ts - конфигурация Vite
+- tsconfig.json - конфигурация TypeScript
