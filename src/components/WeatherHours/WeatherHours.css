@@ -1,0 +1,102 @@
+.weather-hours {
+	display: flex;
+	justify-self: flex-start;
+	margin: 20px 0 0;
+	padding: 10px 20px;
+	border: 1px solid #c8d4e6;
+	border-bottom: none;
+	border-radius: 5px;
+	height: 150px;
+	overflow-x: auto;
+	overflow-y: hidden;
+	scroll-behavior: smooth;
+	-webkit-overflow-scrolling: touch;
+}
+
+.weather-card {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 30px;
+	width: 100%;
+}
+
+.weather-hour {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex-shrink: 0;
+	min-width: 70px;
+}
+
+.weather-hour-time {
+	font-size: 14px;
+}
+
+.weather-hour-temp {
+	font-size: 14px;
+	font-weight: 500;
+}
+
+.weather-hour-icon {
+	height: 64px;
+	width: 64px;
+}
+
+@media (max-width: 1024px) {
+	.weather-hours {
+		padding: 10px 15px;
+	}
+
+	.weather-card {
+		flex-wrap: nowrap;
+		gap: 25px;
+		width: max-content;
+	}
+}
+
+@media (max-width: 600px) {
+	.weather-hours {
+		height: 135px;
+		padding: 10px;
+		border-radius: 8px;
+	}
+
+	.weather-card {
+		gap: 20px;
+	}
+
+	.weather-hour {
+		min-width: 65px;
+	}
+
+	.weather-hour-time {
+		font-size: 12px;
+	}
+
+	.weather-hour-temp {
+		font-size: 13px;
+	}
+
+	.weather-hour-icon {
+		width: 50px;
+		height: 50px;
+	}
+}
+
+.weather-hours::-webkit-scrollbar {
+	height: 6px;
+}
+
+.weather-hours::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.weather-hours::-webkit-scrollbar-thumb {
+	background: #b8c7dd;
+	border-radius: 10px;
+}
+
+.weather-hours::-webkit-scrollbar-thumb:hover {
+	background: #8fa8c9;
+}

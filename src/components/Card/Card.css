@@ -1,0 +1,98 @@
+.card {
+	width: 100%;
+	max-width: 720px;
+	margin: 28px auto;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+	color: #0f172a;
+}
+
+.card__header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding-top: 6px;
+}
+
+.card__title {
+	font-size: 20px;
+	font-weight: 700;
+	color: #07203b;
+	letter-spacing: -0.2px;
+}
+
+.card__date {
+	font-size: 13px;
+	color: #556372;
+}
+
+.card__toggle {
+	display: flex;
+	gap: 8px;
+}
+
+.card__body {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+}
+
+.card__weather {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+
+.card__img {
+	width: 140px;
+	height: 140px;
+	object-fit: contain;
+	background: transparent;
+}
+
+.card__temperature {
+	font-size: 48px;
+	font-weight: 700;
+	color: #07203b;
+}
+
+.card__details {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	padding: 8px 12px;
+	min-width: 220px;
+}
+
+.card__detail-item {
+	list-style: none;
+	font-size: 14px;
+	color: #123047;
+	display: flex;
+	justify-content: flex-start;
+	gap: 5px;
+	align-items: center;
+}
+
+@media (max-width: 520px) {
+	.card {
+		padding: 14px;
+	}
+	.card__body {
+		flex-direction: column;
+		align-items: center;
+	}
+	.card__details {
+		width: 100%;
+		min-width: 0;
+	}
+	.card__img {
+		width: 120px;
+		height: 120px;
+	}
+}
